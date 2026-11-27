@@ -2,7 +2,7 @@
 
 VaultKeeper — программа для Windows, в которой пароли, заметки и доступы к серверам лежат в одном зашифрованном сейфе. Текущая версия — **2.18**. Авторы: [@r8887ch](https://t.me/r8887ch) и [@Dmitry_Thirteenth](https://t.me/Dmitry_Thirteenth).
 
-Готовая программа — файл [VaultKeeper.exe](https://github.com/mrThirteenth/vaultkeeper-releases/releases/latest). Первый запуск дольше следующих. Если выходит более новая версия, программа предлагает скачать её и перезапуститься.
+Готовая программа — файл [VaultKeeper.exe](https://github.com/mrThirteenth/vaultkeeper-releases/releases/latest). Первый запуск дольше следующих.
 
 ## Пароли
 
